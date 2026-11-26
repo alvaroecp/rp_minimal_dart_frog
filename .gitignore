@@ -1,0 +1,9 @@
+cat > .gitignore <<'EOF'
+.dart_tool/
+.dart_frog/
+build/
+
+*.jwk
+*.pem
+*.env
+EOF
